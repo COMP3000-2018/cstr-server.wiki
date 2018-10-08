@@ -2,7 +2,7 @@
 On Windows, this file is located at:
 `c:\Windows\System32\Drivers\etc\hosts`
 On macOS and linux
-`\etc\hosts\`
+`/etc/hosts/`
 2. Set necessary environment variables:
 `FLASK_SECRET` needs to be something random. This is used to create session cookies.
 3. Create a virtual environment, activate and install dependencies of this project
