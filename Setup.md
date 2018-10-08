@@ -3,8 +3,11 @@ On Windows, this file is located at:
 `c:\Windows\System32\Drivers\etc\hosts`
 On macOS and linux
 `\etc\hosts\`
-2. Setup required environment variables
-You should define
-* `FHIR_EHR_SERVER_URL` to point to EHR Server
-* `FHIR_AUTH_SERVER_URL` to point to OAuth Server
-* `FHIR_API_SERVER_URL` to point to API Server
+2. Set necessary environment variables:
+`FLASK_SECRET` needs to be something random. This is used to create session cookies.
+3. Create a virtual environment, activate and install dependencies of this project
+## Development
+3. Set `FLASK_APP` environment
+Set the `FLASK_APP` environment to `"cstr:create_app()"`
+4. Change directory to be in the root of this project.
+5. Start app by going `flask run`.
