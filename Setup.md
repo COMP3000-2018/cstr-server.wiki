@@ -1,5 +1,6 @@
 ## Requirements
 * Python 3.7
+    * Needs to be compiled with SSL suppoport if built from source
 * [Flask](http://flask.pocoo.org/) 
 * [Requests](http://docs.python-requests.org/en/master/)
 * pip for production deployments.
