@@ -14,9 +14,19 @@ On macOS and linux
 `FLASK_SECRET` needs to be something random. This is used to create session cookies.
 3. Create a virtual environment, activate and install dependencies of this project
 ### Development
-4. Set the `FLASK_APP` environment to `cstr:create_app()`
-5. Change directory to be in the root of this project.
-6. Start app by typing `flask run`.
+4. Install the packages that this project depends on.
+
+On macOS and Linux:
+`$ python3.7 setup.py install`
+On Windows:
+```
+PS> python --version
+Python 3.7.1
+PS> python setup.py install
+```
+5. Set the `FLASK_APP` environment to `cstr:create_app()`
+6. Change directory to be in the root of this project.
+7. Start app by typing `flask run`.
 
 ## Troubleshooting
 Ensure that by running `flask run` you are running flask for the correct version of python.
