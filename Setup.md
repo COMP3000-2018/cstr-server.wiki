@@ -26,7 +26,7 @@ PS> python --version
 Python 3.7.1
 PS> python setup.py install
 ```
-5. Set the `FLASK_APP` environment to `cstr:create_app()`
+5. Set the `FLASK_APP` environment variable to `cstr:create_app()`
 6. Change directory to be in the root of this project.
 7. Start app by typing `flask run`.
 
