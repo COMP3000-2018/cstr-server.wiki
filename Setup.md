@@ -17,7 +17,9 @@ On macOS and linux
 4. Install the packages that this project depends on.
 
 On macOS and Linux:
-```$ python3.7 setup.py install```
+```
+$ python3.7 setup.py install
+```
 On Windows:
 ```
 PS> python --version
